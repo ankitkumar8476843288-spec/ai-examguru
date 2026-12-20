@@ -205,7 +205,7 @@ def bump_goal(n=1):
 # ==========================================
 def detect_gemini_model(api_key):
     if not requests or not api_key:
-        return "gemini-2.5-flash"
+        return "gemini-3.8-flash"
     try:
         r = requests.get(
             "https://generativelanguage.googleapis.com/v1beta/models",
@@ -225,14 +225,14 @@ def detect_gemini_model(api_key):
             return models[0]
     except Exception:
         pass
-    return "gemini-2.5-flash"
+    return "gemini-3.8-flash"
 
 def call_gemini_json(api_key, prompt, temperature=0.1):
     candidates = list(dict.fromkeys([
         st.session_state.active_model,
-        "gemini-2.5-flash",
-        "gemini-2.5-flash-lite",
-        "gemini-2.0-flash",
+        "gemini-3.8-flash",
+        "gemini-3.8-flash-lite",
+        "gemini-3.8-flash",
     ]))
     last_err = None
     for model in candidates:
