@@ -231,7 +231,7 @@ def call_gemini_json(api_key, prompt, temperature=0.1):
     candidates = list(dict.fromkeys([
         st.session_state.active_model,
         "gemini-3.8-flash",
-        "gemini-3.8-flash-lite",
+        "gemini-3.8-flash",
         "gemini-3.8-flash",
     ]))
     last_err = None
