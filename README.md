@@ -1,6 +1,6 @@
 # AI ExamGuru — SSC & IBPS Smart Practice
 
-Live site: https://ankitkumar8476843288-spec.github.io/ai-examguru/
+Live site: https://ankitkumar8476843288.github.io/
 
 ## Key Features
 - **Display & Eye Comfort Modes** (in the `⋮` 3-dot menu): Light Mode, Night Mode, Eye Care Mode (Warm Sepia), Warm Night Mode, Blue-Light Filter slider, and Text Size (`A-` / `A` / `A+`).
